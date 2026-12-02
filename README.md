@@ -6,8 +6,13 @@ Aplikacja do zarządzania swoim budżetem z możliwością połączenia ze sobą
 ## STACK
 
 -JavaScript
+
 -PHP 8.3
+
 -PHP obiektowe
+
 -HTML
+
 -CSS
+
 -MySQL
