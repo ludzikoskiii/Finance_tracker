@@ -11,4 +11,3 @@ Aplikacja do zarządzania swoim budżetem z możliwością połączenia ze sobą
 -HTML
 -CSS
 -MySQL
-=======
